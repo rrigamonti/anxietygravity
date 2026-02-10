@@ -1,0 +1,163 @@
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.title {
+    font-size: 2.5rem;
+    color: var(--color-primary-dark);
+    margin-bottom: 1rem;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: var(--color-text-muted);
+}
+
+.form {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.questionBlock {
+    margin-bottom: 2.5rem;
+    border-bottom: 1px solid var(--color-bg-subtle);
+    padding-bottom: 1.5rem;
+}
+
+.questionBlock:last-of-type {
+    border-bottom: none;
+}
+
+.questionText {
+    font-size: 1.1rem;
+    font-weight: 500;
+    margin-bottom: 1rem;
+    color: var(--color-text-main);
+}
+
+.options {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem;
+}
+
+.optionBtn {
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--color-secondary);
+    border-radius: var(--radius-md);
+    background: white;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+}
+
+.optionBtn:hover {
+    background-color: var(--color-bg-subtle);
+}
+
+.selected {
+    background-color: var(--color-primary);
+    color: white;
+    border-color: var(--color-primary);
+    box-shadow: var(--shadow-sm);
+}
+
+.selected:hover {
+    background-color: var(--color-primary-light);
+}
+
+.submitBtn {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    background-color: var(--color-primary);
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: var(--radius-md);
+    margin-top: 2rem;
+    transition: opacity 0.3s;
+}
+
+.submitBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.resultCard {
+    background: white;
+    padding: 3rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    text-align: center;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.resultTitle {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    color: var(--color-text-muted);
+}
+
+.scoreCircle {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 8px solid var(--color-primary);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 2rem;
+    font-weight: 700;
+}
+
+.scoreValue {
+    font-size: 3rem;
+    line-height: 1;
+    color: var(--color-text-main);
+}
+
+.scoreLabel {
+    font-size: 1rem;
+    color: var(--color-text-muted);
+}
+
+.resultLevel {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+.resultText {
+    color: var(--color-text-muted);
+    max-width: 500px;
+    margin: 0 auto 2rem;
+}
+
+.retryBtn {
+    padding: 0.75rem 2rem;
+    border: 1px solid var(--color-text-muted);
+    border-radius: var(--radius-pill);
+    color: var(--color-text-muted);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

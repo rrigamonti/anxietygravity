@@ -1,0 +1,21 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#F4F8F8" />
+  <!-- Body Silhouette -->
+  <path d="M400,100 C430,100 450,130 450,160 C450,190 430,200 460,210 L480,240 L480,350 L460,500 L430,580 L370,580 L340,500 L320,350 L320,240 L340,210 C370,200 350,190 350,160 C350,130 370,100 400,100 Z" fill="#96BBBB" />
+  
+  <!-- Points -->
+  <circle cx="400" cy="140" r="10" fill="#E3B5A4" />
+  <text x="420" y="145" font-family="sans-serif" fill="#2C3E50" font-size="14">Brain Zaps / Dizzy</text>
+  
+  <circle cx="400" cy="190" r="10" fill="#E3B5A4" />
+  <text x="280" y="195" font-family="sans-serif" fill="#2C3E50" font-size="14" text-anchor="end">Lump in Throat</text>
+
+  <circle cx="410" cy="240" r="10" fill="#C0392B" />
+  <text x="430" y="245" font-family="sans-serif" fill="#2C3E50" font-size="14">Racing Heart</text>
+
+  <circle cx="400" cy="300" r="10" fill="#E67E22" />
+  <text x="280" y="305" font-family="sans-serif" fill="#2C3E50" font-size="14" text-anchor="end">Churning Stomach</text>
+
+  <circle cx="320" cy="330" r="10" fill="#E3B5A4" />
+  <text x="250" y="335" font-family="sans-serif" fill="#2C3E50" font-size="14" text-anchor="end">Shaking Hands</text>
+</svg>

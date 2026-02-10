@@ -1,0 +1,92 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+    padding: 2rem;
+    text-align: center;
+}
+
+.title {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    color: var(--color-primary-dark);
+}
+
+.visualizerContainer {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 3rem;
+}
+
+.circle {
+    width: 150px;
+    height: 150px;
+    background-color: var(--color-primary-light);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-weight: 700;
+    font-size: 1.5rem;
+    transition: all 0.5s ease;
+    box-shadow: 0 0 30px rgba(24, 119, 140, 0.3);
+}
+
+/* Phases */
+.inhale {
+    width: 300px;
+    height: 300px;
+    background-color: var(--color-secondary);
+    transition: all 4s ease-in-out;
+}
+
+.hold {
+    width: 300px;
+    height: 300px;
+    background-color: var(--color-secondary);
+    transition: none;
+    /* Stay expanded */
+}
+
+.exhale {
+    width: 150px;
+    height: 150px;
+    background-color: var(--color-primary-light);
+    transition: all 8s ease-in-out;
+}
+
+.controlBtn {
+    padding: 1rem 3rem;
+    font-size: 1.25rem;
+    border-radius: var(--radius-pill);
+    background-color: var(--color-text-main);
+    color: white;
+    margin-bottom: 3rem;
+    transition: background 0.3s;
+}
+
+.controlBtn:hover {
+    background-color: var(--color-text-muted);
+}
+
+.info {
+    max-width: 400px;
+    color: var(--color-text-muted);
+    font-size: 0.95rem;
+    line-height: 1.8;
+    background: white;
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.info p {
+    margin-bottom: 0.5rem;
+}
